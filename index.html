@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Click Game Multi-Level</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="overlay">
+  <h1>Click The Box</h1>
+  <button id="startBtn">Start Game</button>
+  <p>
+Click the green box as fast as you can.  
+Level up every 10 points.  
+Speed increases each level.  
+Beat the leaderboard!
+</p>
+</div>
+
+<div id="countdown"></div>
+
+<h2>Score: <span id="score">0</span></h2>
+<h3>High Score: <span id="highScore">0</span></h3>
+<h3>Level: <span id="level">1</span></h3>
+<h3>Combo: <span id="combo">x1</span></h3>
+<h3>Time: <span id="time">10</span></h3>
+
+<div id="gameArea">
+  <div id="box" style="display:none;"></div>
+</div>
+
+<button id="restartBtn" style="display:none;">Restart</button>
+<button id="leaderboardBtn">Leaderboard</button>
+
+<div id="leaderboardScreen" style="display:none;">
+  <h1>Leaderboard</h1>
+  <ol id="leaderboardList"></ol>
+  <button id="backBtn">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
